@@ -1,0 +1,7 @@
+
+<!-- #ifdef VENDOR_EDIT -->
+<!--Haiping.Zhong@swdp.android.config, 2015/04/16, add for oppo.brightness.mode.automatic -->
+<permissions>
+    <feature name="oppo.brightness.mode.automatic" />
+</permissions>
+<!-- #endif //VENDOR_EDIT -->

@@ -1,0 +1,64 @@
+<!-- This file is auto-generated.  DO NOT MODIFY. -->
+
+<permissions>
+    <feature name="oppo.hw.manufacturer.mtk" />
+    <feature name="oppo.sw.solution.device" />
+    <feature name="oppo.inexact.alarm" />
+    <feature name="oppo.filtrated.app" />
+    <feature name="mtk.gemini.support" />
+    <feature name="oppo.support.single.partition" />
+    <!-- #ifdef VENDOR_EDIT -->
+    <!-- Jason.Lee@PhoneSW.DSP.MotionTDT, 2014/11/20, Add for oppo gesture -->
+    <!-- <feature name="oppo.infrared.gesture.support" /> -->
+    <!-- #endif //VENDOR_EDIT -->
+    <feature name="oppo.breath.light.support" />
+    <feature name="oppo.quick.shot.support" />
+    <feature name="oppo.memory.auto.deep.clean" />
+
+    <feature name="oppo.memory.auto.clean" />
+    <feature name="oppo.screen.hovering.support" />
+
+    <!-- <feature name="oppo.amoled.theme" />  -->
+
+    <!-- #ifdef VENDOR_EDIT -->
+    <!--Haiping.Zhong@swdp.android.config for disable support install(move) app to internal(external) sdcard -->
+    <feature name="oppo.app2sd.disabled" />
+    <!-- #endif //VENDOR_EDIT -->
+
+    <feature name="oppo.black.gesture.proximitysensor.support" />
+
+
+    <!-- #ifdef VENDOR_EDIT -->
+    <!--Haiping.Zhong@swdp.android.config, 2015/04/09, add for oppo.otg.connection.menu.support -->
+    <feature name="oppo.otg.connection.menu.support" />
+    <!-- #endif //VENDOR_EDIT -->
+
+
+
+
+    <feature name="oppo.navigationbar.support" />
+
+
+    <!-- #ifdef VENDOR_EDIT -->
+    <!--Haiping.Zhong@swdp.android.config, 2015/07/02, add for oppo.guard.elf.support -->
+    <feature name="oppo.guard.elf.support" />
+    <!-- #endif //VENDOR_EDIT -->
+
+
+    <!-- #ifdef COLOROS_EDIT -->
+    <!--Jianjun.Dan@Plf.graphic, 2015/09/02, add for proximity sensor support-->
+    <feature name="oppo.leather.proximity.sensor.support" />
+    <!-- #endif //COLOROS_EDIT -->   
+    
+    <!-- #ifdef COLOROS_EDIT -->
+    <!--Jianjun.Dan@Plf.graphic, 2015/12/08, add feature -->
+    <feature name="oppo.disable.small.window.leather.endcallview" />
+    <!-- #endif //COLOROS_EDIT -->
+
+    <!-- Runsheng.Pei@Swdp.Android.Ams.Broadcast.Optimize, 2016/02/01, add for oppo broadcast optimize: -->
+    <feature name="oppo.ams.broadcast.oppobt" />
+    <!-- LiangJing.Fu@Plf.Framework, 2015/11/28, Add for hide navigationbar -->
+    <feature name="oppo.navigationbar.hidefunction" />
+    <!-- COMM center feater-->
+    <feature name="oppo.commcenter.reboot.dialog" />
+</permissions>

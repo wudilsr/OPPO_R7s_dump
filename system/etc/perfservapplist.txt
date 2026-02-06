@@ -1,0 +1,2 @@
+com.imangi.templerun2 3
+com.tencent.karaoke 5
